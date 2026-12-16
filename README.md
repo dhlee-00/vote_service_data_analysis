@@ -62,7 +62,7 @@
 익명 투표 소셜 앱의 핵심 가치는 친구와 투표를 주고받는 상호작용에 있습니다.  
 하지만 Ping은 가입이 서비스 초기 한 달(2023년 5월)에 몰린 뒤 활성 유저가 빠르게 줄었습니다.
 
-<img src="image/01_signup_and_active_rate.png" width="700" alt="월별 신규 가입자 수와 가입 후 경과일별 활성 유저 비율">
+<img src="image_vote/01_signup_and_active_rate.png" width="700" alt="월별 신규 가입자 수와 가입 후 경과일별 활성 유저 비율">
 
 - 전체 가입자 677,085명 중 93.9%(635,505명)가 2023년 5월 한 달에 가입함
 - 가입 당일 활성 유저 비율은 0.63%, 28일 후에는 0.04%까지 낮아짐 (전체 가입자 기준)
@@ -71,7 +71,7 @@
 
 ### 문제 정의
 
-<img src="image/03_funnel_bottleneck.png" width="700" alt="가입 후 단계별 도달 비율">
+<img src="image_vote/02_funnel_bottleneck.png" width="700" alt="가입 후 단계별 도달 비율">
 
 - **가입 후 이탈의 병목은 질문세트 배정**
 - **조기 가입자일수록 낮은 배정률**
@@ -113,7 +113,7 @@
 
 #### 아하모먼트 도달 여부별 재투표율
 
-<img src="image/05_aha_retention.png" width="500" alt="3일 내 투표 횟수 구간별 72시간 이후 재투표율">
+<img src="image_vote/03_aha_retention.png" width="500" alt="3일 내 투표 횟수 구간별 72시간 이후 재투표율">
 
 - 아하모먼트 도달(3일 내 15회 이상) 95.00% vs 미도달 76.41%, 격차 18.6%p (친구 수 6~40명 구간 기준)
 - 카이제곱·피셔 정확검정 모두 유의함 (p < 0.05)
@@ -136,7 +136,7 @@
 
 ##### A/B 테스트 1 · 투표 유도 (핵심)
 
-<img src="image/06_ab_test1_mockup.png" width="480" alt="A/B 테스트 1 대조군·실험군 화면 예시">
+<img src="image_vote/a.png" width="480" alt="A/B 테스트 1 대조군·실험군 화면 예시">
 
 | 항목 | 내용 |
 |---|---|
@@ -149,7 +149,7 @@
 
 ##### A/B 테스트 2 · 친구 연결 유도 (추가 검증)
 
-<img src="image/07_ab_test2_mockup.png" width="480" alt="A/B 테스트 2 대조군·실험군 화면 예시">
+<img src="image_vote/0b.png" width="480" alt="A/B 테스트 2 대조군·실험군 화면 예시">
 
 | 항목 | 내용 |
 |---|---|
@@ -174,7 +174,7 @@
 
 #### 초기 친구 상호작용·투표 경험과 후속 활동
 
-<img src="image/11_interaction_vote_groups.png" width="500" alt="친구 상호작용 × 투표 경험 수준별 후속 활동률">
+<img src="image_vote/11_interaction_vote_groups.png" width="500" alt="친구 상호작용 × 투표 경험 수준별 후속 활동률">
 
 - 후속 활동률은 실제 경험의 깊이에 따라 뚜렷한 차이가 나타남
 - 첫 핵심행동이 1시간 이내인 유저보다 1~24시간 내 도달한 유저의 7일 후속 활동률이 더 높아, 속도만으로는 설명력에 한계가 있음
@@ -200,7 +200,8 @@
 
 #### 이탈 전 관계 유형 변화
 
-<img src="image/14_relation_type_change.png" width="700" alt="활동 기간 그룹별 이탈 전 관계 유형 구성 변화">
+<img src="image_vote/14_1_relation_type_change.png" width="700" alt="활동 기간 그룹별 이탈 전 관계 유형 구성 변화">
+<img src="image_vote/14_2_relation_type_change.png" width="700" alt="활동 기간 그룹별 이탈 전 관계 유형 구성 변화">
 
 - **이탈 기준**: 28일 연속 비활성 이후 재유입하지 않은 유저 ([Google Play 공식 블로그](https://medium.com/googleplaydev/the-user-journey-disengagement-and-reactivation-6e34fe04694a) 기준 반영)
 - **분석 대상 필터링**: 투표 유저 4,849명 중 3일 이상 투표, 첫~마지막 투표 간격 7일 이상, 28일 이상 미접속 조건을 모두 만족한 3,801명(78.4%)
@@ -225,7 +226,7 @@
 
 **혼자서도 참여할 수 있는 콘텐츠: 밸런스게임**
 
-<img src="image/15_balance_game.png" width="700" alt="밸런스게임 화면 예시">
+<img src="image_vote/15_balance_game.png" width="700" alt="밸런스게임 화면 예시">
 
 - 다양한 주제의 밸런스게임에 혼자 참여하고, 결과를 친구 및 친구가 아닌 학생들과 비교하는 구조
   - 다른 학생의 답변과 내 답변 비교, 나와 같은 답을 한 학생 확인
@@ -239,7 +240,7 @@
 
 #### 카테고리별 초성 확인 반응
 
-<img src="image/18_category_open_rate.png" width="500" alt="카테고리별 초성 확인율">
+<img src="image_vote/18_category_open_rate.png" width="500" alt="카테고리별 초성 확인율">
 
 - 초성 1개 이상 확인율: 우정·관계 7.92%, 연애·호감 7.42%로 기타 카테고리(3.74\~4.53%) 대비 약 1.6\~2.1배 높음
 - 초성을 많이 확인한 기록일수록 **우정·관계와 연애·호감** 카테고리의 합산 비중이 높아짐: 59.3%(1개) → 71.5%(2개) → 78.4%(3개)<br>
@@ -248,7 +249,7 @@
 
 #### 반응과 결제의 연관성
 
-<img src="image/19_reaction_payment.png" width="700" alt="반응 유형별 결제 경험률">
+<img src="image_vote/19_reaction_payment.png" width="700" alt="반응 유형별 결제 경험률">
 
 - 반응 유형별 결제 경험률: 미반응 3.8% → 읽기만 7.6% → 초성 개봉만 8.6% → 답장·초성 개봉 모두 11.8%
 - 반대 방향으로도 결제 유저의 반응률(12.1%)이 미결제 유저(7.2%)보다 높아, 반응과 결제 경험 사이의 연관성을 재확인함
